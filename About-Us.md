@@ -1,1 +1,1 @@
-[[About Us|internal-ref]]
+[[About Us|About Us]]
