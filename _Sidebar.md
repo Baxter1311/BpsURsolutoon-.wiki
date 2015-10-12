@@ -1,1 +1,1 @@
-([Website](http://www.BaxterPestSolutions.com/))
+[Website](http://www.BaxterPestSolutions.com/)
